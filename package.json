@@ -1,0 +1,14 @@
+{
+  "name": "capstone-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress API tests for capstone project",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
